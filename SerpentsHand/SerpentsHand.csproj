@@ -31,21 +31,21 @@
 
     <ItemGroup>
         <PackageReference Include="BepInEx.AssemblyPublicizer.MSBuild" Version="0.4.3" PrivateAssets="all"/>
-        <PackageReference Include="Lib.Harmony" Version="2.2.2"/>
-        <PackageReference Include="Northwood.LabAPI" Version="1.1.7"/>
+        <PackageReference Include="Lib.Harmony" Version="2.4.3" />
         <PackageReference Include="System.Net.Http" Version="4.3.4"/>
-        <PackageReference Include="System.Text.Json" Version="10.0.9"/>
+        <PackageReference Include="System.Text.Json" Version="10.0.0" />
     </ItemGroup>
 
     <ItemGroup>
-        <Reference Include="Assembly-CSharp" HintPath="$(sl_references)\Assembly-CSharp.dll" Publicize="true"/>
-        <Reference Include="Assembly-CSharp-firstpass" HintPath="$(sl_references)\Assembly-CSharp-firstpass.dll"/>
+        <Reference Include="LabApi" HintPath="$(sl_references)\LabApi.dll" Private="false"/>
+        <Reference Include="YamlDotNet" HintPath="$(sl_references)\YamlDotNet.dll" Private="false"/>
+        <Reference Include="Northwood.SCPSL" HintPath="$(sl_references)\Northwood.SCPSL.dll" Publicize="true"/>
+        <Reference Include="DigitalDust" HintPath="$(sl_references)\DigitalDust.dll"/>
         <Reference Include="CommandSystem.Core" HintPath="$(sl_references)\CommandSystem.Core.dll"/>
         <Reference Include="CustomRespawnWaves" HintPath="$(labapi_plugins)\CustomRespawnWaves.dll"/>
         <Reference Include="Mirror" HintPath="$(sl_references)\Mirror.dll"/>
         <Reference Include="NorthwoodLib" HintPath="$(sl_references)\NorthwoodLib.dll"/>
         <Reference Include="Pooling" HintPath="$(sl_references)\Pooling.dll"/>
-        <Reference Include="ProjectMER" HintPath="$(labapi_plugins)\ProjectMER.dll"/>
         <Reference Include="UncomplicatedCustomRoles" HintPath="$(labapi_plugins)\UncomplicatedCustomRoles.dll"/>
         <Reference Include="UnityEngine" HintPath="$(sl_references)\UnityEngine.dll"/>
         <Reference Include="UnityEngine.AnimationModule" HintPath="$(sl_references)\UnityEngine.AnimationModule.dll"/>
@@ -56,7 +56,6 @@
 
     <ItemGroup>
         <Content Include="..\README.md" Link="README.md"/>
-        <Content Include="..\CHANGELOG.md" Link="CHANGELOG.md"/>
     </ItemGroup>
 
     <Target Name="PostBuild" AfterTargets="PostBuildEvent">

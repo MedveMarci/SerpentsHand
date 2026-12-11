@@ -35,6 +35,7 @@ public class SerpentsHandWave : CustomTimeBasedWave, IAnnouncedWave, ILimitedWav
     public int InitialRespawnTokens { get; set; } = 1;
 
     public int RespawnTokens { get; set; }
+    public int NumberOfTimesSpawned { get; set; }
 
     public override void Init()
     {
