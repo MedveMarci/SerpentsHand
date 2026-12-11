@@ -38,7 +38,7 @@ the game.
 ## RespawnTimer
 
 If [RespawnTimer](https://github.com/MedveMarci/RespawnTimer/releases/latest) is installed (any of the three variants:
-`RespawnTimer.dll`, `RespawnTimer-HSM.dll` or `RespawnTimer-RueI.dll`), Serpent's Hand registers itself with it on
+`RespawnTimer.dll` or `RespawnTimer-HSM.dll`), Serpent's Hand registers itself with it on
 startup. This is a soft dependency - the integration is skipped silently when RespawnTimer is not present.
 
 The following placeholders then become available in `TimerBeforeSpawn.txt` and `TimerDuringSpawn.txt`:
